@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Copy Helper</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div id="toolbar">
+    <h1>HTTP Copy Helper</h1>
+    <button id="btnCopyAll" disabled>Copy cURL + Response</button>
+    <input id="filterInput" type="text" placeholder="Filter URLs (e.g. api, .json, POST)" spellcheck="false">
+    <button id="btnClear">Clear</button>
+  </div>
+
+  <div id="container">
+    <div id="request-list"></div>
+    <div id="detail-panel">
+      <div id="detail-empty">选择一个网络请求查看详情</div>
+      <div id="detail-content" style="display:none">
+        <textarea id="detail-text" readonly></textarea>
+      </div>
+    </div>
+  </div>
+
+  <script src="panel.js"></script>
+</body>
+</html>
